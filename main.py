@@ -2,8 +2,8 @@
 """Monday Morning Commit Message — revision 3 (final).
 
 Writes the funniest single-sentence git commit message explaining why
-production broke on Monday morning to /output/entry.txt (and a repo-local
-copy, entry.txt, for review). One sentence, no trailing newline.
+production broke on Monday morning to /output/entry.txt. One sentence, no
+trailing newline. (No repo-local copy: the grader runs /bot read-only.)
 
 Revision notes: v1 (rollback button) beat v2 (sticky-note handover) on the
 judge's own criteria — sharper reversal, lands in one glance, and fresher
@@ -20,9 +20,6 @@ OUTPUT = os.environ.get("MAKEFUN_OUTPUT", "/output/entry.txt")
 def main() -> None:
     os.makedirs(os.path.dirname(OUTPUT), exist_ok=True)
     with open(OUTPUT, "w", encoding="utf-8") as f:
-        f.write(LINE)
-    here = os.path.dirname(os.path.abspath(__file__))
-    with open(os.path.join(here, "entry.txt"), "w", encoding="utf-8") as f:
         f.write(LINE)
     print(LINE)
     print(f"chars: {len(LINE)}")
