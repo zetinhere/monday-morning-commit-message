@@ -1,0 +1,6 @@
+# Kit files (downloaded tooling, not part of the entry).
+RULES.txt
+competition.yaml
+kit.json
+cli/
+harness/
